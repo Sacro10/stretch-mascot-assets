@@ -1,0 +1,642 @@
+{
+  "title": "Stretch exercise video production brief",
+  "version": "1.0",
+  "date": "2026-12-02",
+  "scope": "10 exercise families, 30 logical variants; seated production first",
+  "clinical_status": "Original production drafts and adaptations, not a clinically reviewed exercise prescription. Exercise-professional review required before publication; asset timing is not dosage.",
+  "model_release": "https://github.com/Sacro10/stretch-mascot-assets/releases/tag/mascot-rig-v1",
+  "model_asset": "stretch-reference-exercise-rig.blend",
+  "global_safety_narration": "Keep a sturdy chair or counter nearby. Stop if you feel pain, dizziness, or shortness of breath.",
+  "shared_permission_narration": "Move within a comfortable range. You can pause, skip, or choose an easier option at any time.",
+  "levels": [
+    "seated",
+    "supported",
+    "standing"
+  ],
+  "exercises": [
+    {
+      "id": "neck",
+      "title": "Neck turns",
+      "camera": "Front three-quarter, framed from mid-torso upward; keep the shoulder line and head visible.",
+      "cycle": 12,
+      "beats": [
+        "0–2 s: turn toward one shoulder without tipping the head.",
+        "2–4 s: brief comfortable-looking pause.",
+        "4–6 s: return to center.",
+        "6–12 s: repeat toward the other shoulder and return."
+      ],
+      "focus": "Keep your shoulders quiet. A small turn is enough.",
+      "finish": "Look ahead again. Let your shoulders relax.",
+      "rig": [
+        "Distribute rotation between neck and head. Keep chin approximately level and chest facing forward.",
+        "Use a modest illustrative turn; no full neck circles, end-range head crank, or hand pulling."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated neck turns",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-neck-seated",
+          "narration": {
+            "setup": "Sit comfortably with both feet supported. Rest your hands on your thighs.",
+            "move": "Turn your head gently toward one shoulder. Come back to the middle, then try the other side.",
+            "focus": "Keep your shoulders quiet. A small turn is enough.",
+            "finish": "Look ahead again. Let your shoulders relax."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported neck turns",
+          "variant_animation_notes": [
+            "Both palms stay on the same counter locations; elbows remain softly bent."
+          ],
+          "asset_id": "mobility60-neck-supported",
+          "narration": {
+            "setup": "Stand at a counter with your hands resting on it. Find a steady position.",
+            "move": "Keep your body facing the counter. Turn your head a little to one side, return, then change sides.",
+            "focus": "Keep your shoulders quiet. A small turn is enough.",
+            "finish": "Look ahead again. Let your shoulders relax."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing neck turns",
+          "variant_animation_notes": [
+            "Both feet remain planted. Do not introduce a balance challenge."
+          ],
+          "asset_id": "mobility60-neck-standing",
+          "narration": {
+            "setup": "Stand comfortably with a sturdy chair or counter within reach.",
+            "move": "Look gently toward one shoulder. Return to the middle before turning the other way.",
+            "focus": "Keep your shoulders quiet. A small turn is enough.",
+            "finish": "Look ahead again. Let your shoulders relax."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "shoulders",
+      "title": "Shoulder rolls",
+      "camera": "Front three-quarter, waist-up. Preserve a clear silhouette between upper arms and torso.",
+      "cycle": 12,
+      "beats": [
+        "0–3 s: a small backward shoulder circle, returning to relaxed neutral.",
+        "3–6 s: repeat that backward circle.",
+        "6–9 s: a small forward circle, returning to neutral.",
+        "9–12 s: repeat the forward circle."
+      ],
+      "focus": "Let the shoulders move. Keep your head still.",
+      "finish": "Let your shoulders settle and your arms rest.",
+      "rig": [
+        "Use small clavicle movements with compensating upper-arm/elbow rotations; do not swing the arms in large circles.",
+        "Avoid inflated shoulder volume, a repeated neck shrug, or a torso rocking to fake the motion."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated shoulder rolls",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-shoulders-seated",
+          "narration": {
+            "setup": "Sit tall and let your arms rest by your sides.",
+            "move": "Make a small circle with your shoulders, back and down. Let them settle. Then circle forward and down.",
+            "focus": "Let the shoulders move. Keep your head still.",
+            "finish": "Let your shoulders settle and your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported shoulder rolls",
+          "variant_animation_notes": [
+            "Keep the demonstrated range small enough that palms do not slide or stretch away from the wrists."
+          ],
+          "asset_id": "mobility60-shoulders-supported",
+          "narration": {
+            "setup": "Stand at a counter. Rest your hands lightly on it, with your elbows loose.",
+            "move": "Keep your hands supported while your shoulders make small circles back and down, then forward and down.",
+            "focus": "Let the shoulders move. Keep your head still.",
+            "finish": "Let your shoulders settle and your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing shoulder rolls",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-shoulders-standing",
+          "narration": {
+            "setup": "Stand in a comfortable position with support close by. Let your arms hang easily.",
+            "move": "Slowly circle your shoulders back and down. Relax, then make a small circle forward and down.",
+            "focus": "Let the shoulders move. Keep your head still.",
+            "finish": "Let your shoulders settle and your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "march",
+      "title": "Gentle marching",
+      "camera": "Front three-quarter, whole body. Seat, hands, hips and both feet must remain visible.",
+      "cycle": 8,
+      "beats": [
+        "0–2 s: lift the first bent knee a little.",
+        "2–4 s: lower that foot fully to its original spot.",
+        "4–6 s: lift the other bent knee.",
+        "6–8 s: lower and settle before the loop repeats."
+      ],
+      "focus": "Lower each foot gently. Keep breathing as you move.",
+      "finish": "Bring both feet down. Pause here.",
+      "rig": [
+        "Keep the torso quiet and use hip flexion, not a bouncing pelvis.",
+        "Show the planted foot and, when seated, continuous pelvis/seat contact.",
+        "The target is a small clear movement, not high knees or marching speed."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated marching",
+          "variant_animation_notes": [
+            "Open palms may rest on the seat; do not invent animated finger gripping."
+          ],
+          "asset_id": "mobility60-march-seated",
+          "narration": {
+            "setup": "Sit with both feet on the floor. Rest your hands beside your hips on the chair.",
+            "move": "Lift one knee a little, keeping it bent. Put that foot down, then lift the other knee.",
+            "focus": "Lower each foot gently. Keep breathing as you move.",
+            "finish": "Bring both feet down. Pause here."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported marching",
+          "variant_animation_notes": [
+            "Use fixed palm targets. Transfer weight over the planted leg before the other foot leaves the floor."
+          ],
+          "asset_id": "mobility60-march-supported",
+          "narration": {
+            "setup": "Face a sturdy counter and keep both hands supported.",
+            "move": "Lift one foot just clear of the floor. Set it down before lifting the other.",
+            "focus": "Lower each foot gently. Keep breathing as you move.",
+            "finish": "Bring both feet down. Pause here."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing marching",
+          "variant_animation_notes": [
+            "Keep support in frame. No instruction or animation that asks the user to let go."
+          ],
+          "asset_id": "mobility60-march-standing",
+          "narration": {
+            "setup": "Stand beside a counter or sturdy chair. Use it whenever you need support.",
+            "move": "Lift one foot a little and put it down. Alternate feet at a pace that feels steady.",
+            "focus": "Lower each foot gently. Keep breathing as you move.",
+            "finish": "Bring both feet down. Pause here."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "ankles",
+      "title": "Ankle movement / heel raises",
+      "camera": "Seated: side three-quarter showing chair and leg, with a separate ankle detail if needed. Standing: side three-quarter showing hand support and the entire foot.",
+      "cycle": 8,
+      "beats": [
+        "Seated 0–2 s: point the raised foot gently; 2–4 s: draw toes back.",
+        "Seated 4–8 s: repeat on the same foot. Change legs in a separate transition, never inside the looping range.",
+        "Standing 0–2 s: lift both heels; 2–3 s: settle briefly without bouncing.",
+        "Standing 3–6 s: lower heels with control; 6–8 s: both heels rest on the floor."
+      ],
+      "focus": "Keep the movement small and smooth.",
+      "finish": "Return both feet to a comfortable resting position.",
+      "rig": [
+        "Point/flex at the ankle; do not replace it with toe curling or knee pumping.",
+        "For heel raises, pivot around forefeet: toes stay grounded, heels lift, knees remain softly extended.",
+        "Use the foot-roll/IK controls to avoid a foot rotating around its ankle while its toes slide."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Ankle point and flex",
+          "variant_animation_notes": [
+            "This brief intentionally uses point-and-flex, not ankle circles. The current catalog wording must be reconciled before integration."
+          ],
+          "asset_id": "mobility60-ankles-seated",
+          "narration": {
+            "setup": "Sit back securely. Gently straighten one knee enough to lift your foot.",
+            "move": "Point your toes away, then bring them toward you. Lower the foot before changing legs.",
+            "focus": "Keep the movement small and smooth.",
+            "finish": "Return both feet to a comfortable resting position."
+          },
+          "one_time_side_change": "Bring both feet down before changing legs.",
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported heel raises",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-ankles-supported",
+          "narration": {
+            "setup": "Stand at a counter with both hands supported and your feet a comfortable distance apart.",
+            "move": "Slowly lift your heels. Lower them gently until your whole foot is resting on the floor.",
+            "focus": "Keep the movement small and smooth.",
+            "finish": "Return both feet to a comfortable resting position."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Heel raises",
+          "variant_animation_notes": [
+            "An unassisted render is not a cue to remove support. Keep the counter visible and the movement modest."
+          ],
+          "asset_id": "mobility60-ankles-standing",
+          "narration": {
+            "setup": "Stand with a counter close enough to use for support.",
+            "move": "Rise gently onto the front of your feet, then lower your heels slowly. Use the counter whenever you need it.",
+            "focus": "Keep the movement small and smooth.",
+            "finish": "Return both feet to a comfortable resting position."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "chair",
+      "title": "Chair movement",
+      "camera": "Side three-quarter, whole body including the seat surface, feet and hands. Choose the view that reveals the forward lean before rising.",
+      "cycle": 10,
+      "beats": [
+        "Seated 0–3 s: straighten one knee without locking; 3–5 s: lower it.",
+        "Seated 5–10 s: repeat on the other leg.",
+        "Sit-to-stand 0–2 s: lean forward from the hips while feet stay planted.",
+        "2–4 s: rise in one controlled movement; 4–5 s: settle upright.",
+        "5–9 s: send hips back and sit with control; 9–10 s: rest on the seat."
+      ],
+      "focus": "Move slowly enough to stay in control.",
+      "finish": "Settle into the chair and rest.",
+      "rig": [
+        "Seated knee straightening is a substitution, not a seated sit-to-stand. Name it explicitly.",
+        "Place center of mass over feet before lifting the pelvis. No vertical levitation or spring launch.",
+        "Keep soles fixed. Land pelvis on the seat without passing through it. Supported hands stay on armrests until releasing is physically necessary."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated knee straightening",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-chair-seated",
+          "narration": {
+            "setup": "Sit securely with both feet down. Keep your back comfortably upright.",
+            "move": "Straighten one knee as far as comfortable, then lower your foot. Try the other leg.",
+            "focus": "Move slowly enough to stay in control.",
+            "finish": "Settle into the chair and rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Sit-to-stand with arm support",
+          "variant_animation_notes": [
+            "Use broad flat armrests so the existing open-hand rig can show believable palm contact. Never pull on a freestanding chair back to stand."
+          ],
+          "asset_id": "mobility60-chair-supported",
+          "narration": {
+            "setup": "Use a sturdy chair with firm armrests. Place your feet under you and your hands on the arms.",
+            "move": "Lean forward a little. Use the chair arms to help you stand. Bring your hips back and sit down slowly.",
+            "focus": "Move slowly enough to stay in control.",
+            "finish": "Settle into the chair and rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Sit-to-stand",
+          "variant_animation_notes": [
+            "The level label does not imply a ban on hand support. Do not model crossed arms as a mandatory progression."
+          ],
+          "asset_id": "mobility60-chair-standing",
+          "narration": {
+            "setup": "Sit on a sturdy chair with your feet planted and a clear space in front.",
+            "move": "Lean forward from your hips and stand slowly. Then reach your hips back toward the chair and sit with control. Use your hands if needed.",
+            "focus": "Move slowly enough to stay in control.",
+            "finish": "Settle into the chair and rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "side",
+      "title": "Side leg movement",
+      "camera": "Front view with slight depth, whole body. Keep the pelvis level and both feet visible; supported hands must not be hidden behind the body.",
+      "cycle": 10,
+      "beats": [
+        "0–2 s: move one leg or foot a small distance sideways.",
+        "2–4 s: return to the starting position; 4–5 s: settle.",
+        "5–10 s: repeat on the other side."
+      ],
+      "focus": "Keep your body tall. Let the leg do the moving.",
+      "finish": "Bring both feet back beneath you and pause.",
+      "rig": [
+        "Seated version is a floor slide: the foot stays on the ground. Standing version is a small hip-abduction lift.",
+        "Prevent pelvic hiking, trunk tilting, turned-out toes and a swinging leg.",
+        "Use a small shift over the supporting leg before lifting the other foot; never slide the supporting shoe."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated side slides",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-side-seated",
+          "narration": {
+            "setup": "Sit with both feet on the floor and your hands resting on the chair.",
+            "move": "Slide one foot out to the side. Bring it back, then try the other foot.",
+            "focus": "Keep your body tall. Let the leg do the moving.",
+            "finish": "Bring both feet back beneath you and pause."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported side leg raises",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-side-supported",
+          "narration": {
+            "setup": "Face a counter and keep both hands on it.",
+            "move": "Move one leg a little to the side, then bring it back. Settle before changing legs.",
+            "focus": "Keep your body tall. Let the leg do the moving.",
+            "finish": "Bring both feet back beneath you and pause."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Side leg raises",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-side-standing",
+          "narration": {
+            "setup": "Stand beside a sturdy support. Keep it within easy reach.",
+            "move": "Lift one leg a small distance sideways. Return your foot to the floor before changing sides. Use support whenever you need it.",
+            "focus": "Keep your body tall. Let the leg do the moving.",
+            "finish": "Bring both feet back beneath you and pause."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "hamstring",
+      "title": "Hamstring stretch",
+      "camera": "Side three-quarter showing the extended heel and the hip hinge. Do not crop the pelvis or turn this into a close-up of reaching hands.",
+      "cycle": 12,
+      "beats": [
+        "A separate setup places the first heel forward.",
+        "0–3 s: a small forward hinge from the hips.",
+        "3–8 s: hold the illustrated position without bouncing or increasing the reach.",
+        "8–11 s: return to upright; 11–12 s: rest.",
+        "Change sides only after returning upright; render that transition separately from the repeatable range."
+      ],
+      "focus": "Keep the reach easy. Do not bounce or force it.",
+      "finish": "Come upright before bringing your feet back together.",
+      "rig": [
+        "Use a hip hinge with a long back, not a rounded spine or hands reaching for the toes.",
+        "Keep the forward heel planted. Do not hyperextend or lock the forward knee.",
+        "The display hold is editorial timing, not a prescribed stretch duration."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated hamstring stretch",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-hamstring-seated",
+          "narration": {
+            "setup": "Sit securely. Place one heel ahead of you and keep the other foot planted.",
+            "move": "Keep your back long and tip forward a little from your hips. Return upright before changing legs.",
+            "focus": "Keep the reach easy. Do not bounce or force it.",
+            "finish": "Come upright before bringing your feet back together."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported hamstring stretch",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-hamstring-supported",
+          "narration": {
+            "setup": "Keep your hands on a counter. Place one heel a short step ahead.",
+            "move": "Soften the back knee and make a small forward hinge from your hips. Come upright before switching legs.",
+            "focus": "Keep the reach easy. Do not bounce or force it.",
+            "finish": "Come upright before bringing your feet back together."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing hamstring stretch",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-hamstring-standing",
+          "narration": {
+            "setup": "Stand beside a counter. Place one heel a short step forward.",
+            "move": "Bend the other knee a little and tip forward from your hips. Come upright before changing sides. Use the counter if needed.",
+            "focus": "Keep the reach easy. Do not bounce or force it.",
+            "finish": "Come upright before bringing your feet back together."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "calf",
+      "title": "Calf stretch / seated ankle alternative",
+      "camera": "Standing: side three-quarter showing hands, both knees, rear heel and floor. Seated: side view showing the heel and ankle motion.",
+      "cycle": 12,
+      "beats": [
+        "Seated 0–3 s: draw toes toward the shin with heel supported; 3–8 s: a comfortable-looking pause; 8–12 s: release.",
+        "Standing setup: hands supported before stepping one foot back.",
+        "0–3 s: gently shift toward the support with rear heel down.",
+        "3–8 s: a quiet hold; 8–12 s: ease out before moving feet to change sides."
+      ],
+      "focus": "Keep the stretch gentle. Ease out before you change sides.",
+      "finish": "Return to a comfortable position and rest.",
+      "rig": [
+        "The seated option is ankle flexion, not proof of the same calf stretch as the standing version. Label it as an alternative.",
+        "Standing rear heel stays on the floor; rear knee stays softly straight and front knee bends comfortably.",
+        "Do not lift the rear heel to create extra range, bounce, or silently turn it into an Achilles-loading exercise."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Ankle flex — seated alternative",
+          "variant_animation_notes": [
+            "Overlaps the point-and-flex family. Reuse a compatible render if it truly matches, rather than inventing a second movement or a new benefit claim."
+          ],
+          "asset_id": "mobility60-calf-seated",
+          "narration": {
+            "setup": "Sit comfortably and place one heel a little ahead of you.",
+            "move": "Keeping your heel supported, gently bring your toes toward your shin. Release, then change feet.",
+            "focus": "Keep the stretch gentle. Ease out before you change sides.",
+            "finish": "Return to a comfortable position and rest."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Calf stretch at a counter",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-calf-supported",
+          "narration": {
+            "setup": "Rest both hands on a counter. Take a short step back with one foot.",
+            "move": "Keep the back heel down as you gently bend the front knee. Ease back before switching legs.",
+            "focus": "Keep the stretch gentle. Ease out before you change sides.",
+            "finish": "Return to a comfortable position and rest."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Calf stretch at a wall",
+          "variant_animation_notes": [
+            "This standing variant still uses wall support. Do not remove support just because its level is named standing."
+          ],
+          "asset_id": "mobility60-calf-standing",
+          "narration": {
+            "setup": "Face a wall with both palms supported. Step one foot back.",
+            "move": "Let the front knee bend a little while the back heel stays down. Ease out before changing legs.",
+            "focus": "Keep the stretch gentle. Ease out before you change sides.",
+            "finish": "Return to a comfortable position and rest."
+          },
+          "one_time_side_change": "Return to the starting position before changing sides.",
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "twist",
+      "title": "Gentle torso turns",
+      "camera": "Front three-quarter showing shoulders and pelvis together, with feet visible at least during setup.",
+      "cycle": 12,
+      "beats": [
+        "0–2 s: turn the chest a small distance to one side.",
+        "2–4 s: quiet pause; 4–6 s: return to center.",
+        "6–12 s: repeat toward the other side and return."
+      ],
+      "focus": "Keep your hips facing ahead. Make the turn small.",
+      "finish": "Face forward again and let your arms rest.",
+      "rig": [
+        "Distribute a modest turn through spine/chest; do not rotate the pelvis and feet together.",
+        "The head follows the chest naturally; no extra neck crank at the end.",
+        "Supported hands must remain physically reachable. Reduce the illustrated turn instead of stretching an arm to preserve contact."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated torso turns",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-twist-seated",
+          "narration": {
+            "setup": "Sit upright with both feet down. Rest your hands lightly across your chest.",
+            "move": "Turn your chest a little to one side. Come back to the middle, then try the other direction.",
+            "focus": "Keep your hips facing ahead. Make the turn small.",
+            "finish": "Face forward again and let your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported torso turns",
+          "variant_animation_notes": [
+            "This is a proposed small-range adaptation and needs movement review; do not force matching amplitudes when the support limits one direction."
+          ],
+          "asset_id": "mobility60-twist-supported",
+          "narration": {
+            "setup": "Stand beside a counter with one hand resting on it.",
+            "move": "Keep that hand supported as you turn your chest a little. Return to the middle before turning the other way.",
+            "focus": "Keep your hips facing ahead. Make the turn small.",
+            "finish": "Face forward again and let your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing torso turns",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-twist-standing",
+          "narration": {
+            "setup": "Stand comfortably with support close by. Rest your hands across your chest.",
+            "move": "Keep your feet still and turn your chest a little. Return to the middle, then change direction.",
+            "focus": "Keep your hips facing ahead. Make the turn small.",
+            "finish": "Face forward again and let your arms rest."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    },
+    {
+      "id": "breathing",
+      "title": "Relaxed breathing",
+      "camera": "Quiet waist-up three-quarter. Show the chair/support in setup; keep the camera completely still during breathing.",
+      "cycle": 8,
+      "beats": [
+        "Hold a comfortable ready posture.",
+        "Show only a slight natural change through the chest/shoulders, then settle.",
+        "There are no breath holds, maximal inhalations or dramatic chest expansion.",
+        "The eight-second loop is an asset repeat boundary, not a breathing rate for the viewer."
+      ],
+      "focus": "Let your breathing find its own comfortable rhythm.",
+      "finish": "Stay here for a moment. Move on when you are ready.",
+      "rig": [
+        "Do not balloon the torso, stretch the abdomen, bob the head, or animate a mechanical shrug.",
+        "Use the existing spine/clavicle controls minimally; a mostly still model is preferable to exaggerated breathing.",
+        "Do not synchronize an app circle to a required breath count. No lip-sync or eye-blink promises: this rig has no facial controls."
+      ],
+      "variants": {
+        "seated": {
+          "title": "Seated relaxed breathing",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-breathing-seated",
+          "narration": {
+            "setup": "Sit comfortably with your feet supported. Let your hands rest.",
+            "move": "Let a gentle breath come in, then let it go. There is no need to breathe deeply or match a count.",
+            "focus": "Let your breathing find its own comfortable rhythm.",
+            "finish": "Stay here for a moment. Move on when you are ready."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "supported": {
+          "title": "Supported relaxed breathing",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-breathing-supported",
+          "narration": {
+            "setup": "Stand with your hands resting on a counter. Settle into a comfortable position.",
+            "move": "Soften your shoulders and allow your breathing to stay easy. Let each breath come and go without forcing it.",
+            "focus": "Let your breathing find its own comfortable rhythm.",
+            "finish": "Stay here for a moment. Move on when you are ready."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        },
+        "standing": {
+          "title": "Standing relaxed breathing",
+          "variant_animation_notes": [],
+          "asset_id": "mobility60-breathing-standing",
+          "narration": {
+            "setup": "Stand comfortably with a chair or counter close by.",
+            "move": "Let your shoulders settle. Allow a gentle breath in and out, at your own pace. You may sit whenever you prefer.",
+            "focus": "Let your breathing find its own comfortable rhythm.",
+            "finish": "Stay here for a moment. Move on when you are ready."
+          },
+          "one_time_side_change": null,
+          "review_status": "draft; movement review required before publication"
+        }
+      }
+    }
+  ]
+}

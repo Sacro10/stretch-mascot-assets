@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "blender_file": "delivery/stretch-reference-exercise-rig.blend",
+  "preview_file": "delivery/stretch-rig-fluid-motion-check.mp4",
+  "delivery_url": "https://github.com/Sacro10/stretch-mascot-assets/releases/download/mascot-rig-v1/stretch-reference-exercise-rig-delivery.zip",
+  "rig_file_sha256": "93ea281bda3ce2e7251065ee1419c6e30a7abd43e9b37ff94d1277c0391998c8",
+  "deform_joints": 21,
+  "total_bones": 32,
+  "original_model_geometry_uv_textures_preserved": true,
+  "preview": {
+    "fps": 24,
+    "frames": 96,
+    "duration_seconds": 4,
+    "width": 480,
+    "height": 720,
+    "type": "technical joint check, not exercise instruction"
+  },
+  "validation_files": [
+    "delivery/rig-validation.json",
+    "delivery/control-validation.json",
+    "delivery/motion-continuity.json"
+  ],
+  "github_release_url": "https://github.com/Sacro10/stretch-mascot-assets/releases/tag/mascot-rig-v1",
+  "github_blender_download_url": "https://github.com/Sacro10/stretch-mascot-assets/releases/download/mascot-rig-v1/stretch-reference-exercise-rig.blend",
+  "github_package_download_url": "https://github.com/Sacro10/stretch-mascot-assets/releases/download/mascot-rig-v1/stretch-reference-exercise-rig-delivery.zip",
+  "blender_version": "4.5.0",
+  "source_rig_file_sha256": "4db21b39828c3ffd6b862897cf1d3363ae2aad01a1a64cd210b7e18b5dcb806b",
+  "metadata_sanitized": true
+}

@@ -1,0 +1,11 @@
+{
+  "image_size": [800, 1200],
+  "source_preview": "reference-target/reconstruction/reference-model-preview.png",
+  "landmarks": {
+    "pelvis": [414, 676], "waist": [420, 593], "chest": [417, 461], "neck": [417, 355], "head": [406, 231], "head_top": [397, 129],
+    "shoulder.R": [325, 421], "elbow.R": [243, 340], "wrist.R": [176, 256], "hand.R": [128, 192],
+    "shoulder.L": [510, 411], "elbow.L": [571, 340], "wrist.L": [643, 252], "hand.L": [693, 190],
+    "hip.R": [357, 692], "knee.R": [319, 853], "ankle.R": [285, 1038], "toe.R": [259, 1098],
+    "hip.L": [462, 692], "knee.L": [484, 852], "ankle.L": [514, 1035], "toe.L": [538, 1101]
+  }
+}

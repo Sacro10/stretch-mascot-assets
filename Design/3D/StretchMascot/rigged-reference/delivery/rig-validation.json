@@ -1,0 +1,54 @@
+{
+  "source_vertices": 999020,
+  "source_polygons": 1955202,
+  "source_geometry_uv_sha256": "ab7b19171f807990b75c7a6046c63b522458bddd72fd86eb8ab6095bda43a2af",
+  "geometry_topology_uv_preserved": true,
+  "textures_preserved": true,
+  "original_pose_preserved": true,
+  "evaluated_rest_max_error": 1.7881393432617188e-07,
+  "deform_bones": 21,
+  "total_bones": 32,
+  "normalized_weights": true,
+  "maximum_weight_sum_error": 1.7462298274040222e-07,
+  "ik_calibration": {
+    "arm_ik_L": {
+      "bind_joint_error_m": 0.00011226016699374698,
+      "pole_angle": -1.4632299662286554
+    },
+    "leg_ik_L": {
+      "bind_joint_error_m": 1.5879987938344503e-05,
+      "pole_angle": 1.5591296601282298
+    },
+    "arm_ik_R": {
+      "bind_joint_error_m": 3.749378446327442e-05,
+      "pole_angle": 2.652993877991494
+    },
+    "leg_ik_R": {
+      "bind_joint_error_m": 3.555125900570605e-05,
+      "pole_angle": 0.6194984694978732
+    }
+  },
+  "deformation_method": "bone heat on temporary proxy; interpolated weights transferred to original; preserve volume",
+  "limitations": [
+    "No individual finger or facial controls",
+    "Demo is a technical joint-motion check, not an exercise tutorial"
+  ],
+  "motion_checks": {
+    "bezier_quaternion_curves": 84,
+    "cyclic_loop_matrix_error": 0.0,
+    "ik_contact_errors_m": {
+      "DEF_forearm.L": 1.360827691177234e-06,
+      "DEF_shin.L": 1.1732667987776684e-05,
+      "DEF_forearm.R": 7.809459607881251e-06,
+      "DEF_shin.R": 6.572172305839724e-06
+    },
+    "fps": 24,
+    "loop_frames": 96,
+    "pose_checks": [
+      "bind",
+      "arms lowered",
+      "seated range",
+      "march/neck"
+    ]
+  }
+}

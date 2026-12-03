@@ -1,0 +1,24 @@
+{
+  "arm_L": {
+    "snap_error_m": 1.0745380149674383e-07,
+    "solver_error_m": 7.447930307855745e-05,
+    "release_error_m": 1.4057727354849284e-07
+  },
+  "toe_pivot_L": 5.589921916098205e-07,
+  "leg_L": {
+    "snap_error_m": 4.5382843548611445e-07,
+    "solver_error_m": 1.7585713938282403e-05,
+    "release_error_m": 3.3349281679454966e-08
+  },
+  "arm_R": {
+    "snap_error_m": 4.814712530792806e-07,
+    "solver_error_m": 9.199649870136996e-05,
+    "release_error_m": 4.2146848510894035e-08
+  },
+  "toe_pivot_R": 1.038387500654718e-06,
+  "leg_R": {
+    "snap_error_m": 6.952633349471214e-07,
+    "solver_error_m": 2.5240768874525438e-05,
+    "release_error_m": 5.4241045484546706e-08
+  }
+}

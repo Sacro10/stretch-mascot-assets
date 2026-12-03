@@ -1,0 +1,9 @@
+{
+  "quaternion_tracks": 21,
+  "fps": 24,
+  "frames": 96,
+  "max_joint_degrees_per_frame": 0.9362739004105912,
+  "loop_rotation_error_radians": 0,
+  "maximum_component_velocity_seam_error": 6.708511790520788e-06,
+  "passed": true
+}
